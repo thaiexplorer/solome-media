@@ -9,13 +9,21 @@
   },
   {
     "file": "v/2026-12-07-email.mp4",
-    "buffer_post_ids": [],
+    "buffer_post_ids": [
+      "6b115d88a852863982b1a4b2",
+      "6b115d89a852863982b1a51d",
+      "6b115d8929e4b8cede46cd73"
+    ],
     "channel": "facebook,tiktok,youtube",
     "due": "2026-12-07T12:15:00+07:00"
   },
   {
     "file": "v/2026-12-08-online-love.mp4",
-    "buffer_post_ids": [],
+    "buffer_post_ids": [
+      "6b115d8a5da6c0f64cb40d39",
+      "6b115d8b6d9f9c8fbe0988ee",
+      "6b115d8b2cb063da83e13ec2"
+    ],
     "channel": "facebook,tiktok,youtube",
     "due": "2026-12-08T19:00:00+07:00"
   }
