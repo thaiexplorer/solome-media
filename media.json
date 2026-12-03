@@ -1,8 +1,22 @@
 [
   {
     "file": "v/2026-12-08-romance.mp4",
-    "buffer_post_ids": ["6b11468bd954e760aeaf1883"],
+    "buffer_post_ids": [
+      "6b11468bd954e760aeaf1883"
+    ],
     "channel": "youtube",
     "due": "2026-12-08T10:00:00+07:00"
+  },
+  {
+    "file": "v/2026-12-07-email.mp4",
+    "buffer_post_ids": [],
+    "channel": "facebook,tiktok,youtube",
+    "due": "2026-12-07T12:15:00+07:00"
+  },
+  {
+    "file": "v/2026-12-08-online-love.mp4",
+    "buffer_post_ids": [],
+    "channel": "facebook,tiktok,youtube",
+    "due": "2026-12-08T19:00:00+07:00"
   }
 ]
