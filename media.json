@@ -1,0 +1,30 @@
+[
+ {
+  "file": "v/2026-12-10-trip-v2.mp4",
+  "buffer_post_ids": [
+   "6b18e9ad9deff8d778ef9a73",
+   "6b18e9ae03621d5071704ee5",
+   "6b18e9aee1411cd0877e339b"
+  ],
+  "channel": "facebook,tiktok,youtube",
+  "due": "2026-12-10T19:00:00+07:00"
+ },
+ {
+  "file": "v/2026-12-11-summary-v2.mp4",
+  "buffer_post_ids": [
+   "6b18e9af94ff621856455835",
+   "6b18e9af9deff8d778ef9b65",
+   "6b18e9b06c8b830c7501de08"
+  ],
+  "channel": "facebook,tiktok,youtube",
+  "due": "2026-12-11T19:00:00+07:00"
+ },
+ {
+  "file": "2026-12-12-ep1-งานในอนาคต-v4.mp4",
+  "buffer_post_ids": [
+   "6b1927c87ae706b2432603a1"
+  ],
+  "channel": "youtube",
+  "due": "2026-12-12T10:00:00+07:00"
+ }
+]
